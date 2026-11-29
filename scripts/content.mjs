@@ -32,6 +32,7 @@ export const projects = [
  }
 ];
 export const career = [
+ {date:['2026.10–현재','Oct 2026–present'],name:['BeeRFriend','BeeRFriend'],role:['CPO · 제품·개발·사업 기획','CPO · Product, development and business planning']},
  {date:['2026.09–현재','Sep 2026–present'],name:['MOAI','MOAI'],role:['AX Engineer Intern','AX Engineer Intern']},
  {date:['2026.04–08','Apr–Aug 2026'],name:['숭실평화통일 연구원 · SmartAI Lab','Soongsil Institute for Peace and Unification · SmartAI Lab'],role:['학부연구생','Undergraduate Researcher']},
  {date:['2026.03–현재','Mar 2026–present'],name:['숭실대학교','Soongsil University'],role:['AI소프트웨어학부','AI Software']},
@@ -48,9 +49,15 @@ export const additionalWork = {
     title: '다른 프로젝트 기여',
     items: [
       {
+        name: "제타 보이스콜",
+        url: 'https://github.com/kgr0831/zeta-voice-call',
+        description: "채팅 답변이 한 글자씩 나타날 때 행동 묘사까지 읽거나 같은 대사를 반복하는 문제를 해결했습니다. 크롬 확장이 완성된 대사만 골라 한 번씩 읽습니다.",
+      },
+      {
         name: '숭실대 시간표 데모',
         url: 'https://github.com/kgr0831/openSourceProject/tree/main/timetable-demo',
-        description: '2026년 두 학기 4,722개 분반을 학기·학과별로 선택할 수 있게 했습니다. 시간이 미등록된 108개 분반은 목록에 남기고 추천에서 제외했습니다.',
+        description: "2026년 두 학기 4,722개 분반을 학기·학과별로 볼 수 있습니다. 시간이 미등록된 108개는 목록에만 표시합니다. 첫 설정에서 고른 등교 요일과 수업 시간을 시간표 편집기에 이어 주어 다시 입력할 필요가 없게 했습니다.",
+        documentDescription: "첫 설정에서 고른 등교 요일과 시간을 시간표 편집에 이어 줍니다. 4,722개 분반 중 시간이 없는 108개는 목록에만 표시합니다.",
       },
       {
         name: 'BeeRFriend 채용 페이지',
@@ -63,9 +70,16 @@ export const additionalWork = {
     title: 'Other project contributions',
     items: [
       {
+        name: "Zeta Voice Call",
+        url: 'https://github.com/kgr0831/zeta-voice-call',
+        description: "Narration can interrupt a character mid-sentence when chat text arrives a few words at a time. I built a Chrome extension that skips stage directions and speaks each completed line once.",
+        documentDescription: "I built a Chrome extension that reads streaming chat aloud. It skips stage directions and speaks each completed line once.",
+      },
+      {
         name: 'Soongsil timetable demo',
         url: 'https://github.com/kgr0831/openSourceProject/tree/main/timetable-demo',
-        description: 'I made 4,722 class sections from both 2026 terms selectable by term and department. The 108 sections without meeting times stay in the catalog and are excluded from recommendations.',
+        description: "Students can browse 4,722 sections across the two 2026 terms. The 108 sections without meeting times stay in the catalog only. I carried the days and class hours students choose during setup into the timetable editor so they enter them once.",
+        documentDescription: "I carried the days and hours chosen at setup into the editor. Of 4,722 sections, the 108 without meeting times stay in the catalog only.",
       },
       {
         name: 'BeeRFriend careers page',
@@ -76,10 +90,10 @@ export const additionalWork = {
   },
 };
 
-export function additionalWorkHtml(lang) {
+export function additionalWorkHtml(lang, compact = false) {
   const { title, items } = additionalWork[lang];
-  const entries = items.map(({ name, url, description }) =>
-    `<li><a href="${url}">${name}</a><p>${description}</p></li>`
+  const entries = items.map(({ name, url, description, documentDescription }) =>
+    `<li><a href="${url}">${name}</a><p>${compact && documentDescription ? documentDescription : description}</p></li>`
   ).join('');
   return `<section class="additional-work"><h3>${title}</h3><ul>${entries}</ul></section>`;
 }

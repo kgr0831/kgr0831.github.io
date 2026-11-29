@@ -92,7 +92,8 @@ export const otherWork = [
 
 // contributions the previous site listed (kept with their original wording)
 export const contributions = [
-  ['숭실대 시간표 데모', '2026년 두 학기 4,722개 분반을 학기·학과별로 선택할 수 있게 했습니다. 시간이 미등록된 108개 분반은 목록에 남기고 추천에서 제외했습니다.', 'https://github.com/kgr0831/openSourceProject/tree/main/timetable-demo'],
+  ["제타 보이스콜", "채팅 답변이 한 글자씩 나타날 때 행동 묘사까지 읽거나 같은 대사를 반복하는 문제를 해결했습니다. 크롬 확장이 완성된 대사만 골라 한 번씩 읽습니다.", "https://github.com/kgr0831/zeta-voice-call"],
+  ['숭실대 시간표 데모', '2026년 두 학기 4,722개 분반을 학기·학과별로 볼 수 있습니다. 시간이 미등록된 108개는 목록에만 표시합니다. 첫 설정에서 고른 등교 요일과 수업 시간을 시간표 편집기에 이어 주어 다시 입력할 필요가 없게 했습니다.', 'https://github.com/kgr0831/openSourceProject/tree/main/timetable-demo'],
   ['BeeRFriend 채용 페이지', '지원자가 이력서와 포트폴리오를 각각 링크나 파일로 낼 수 있게 지원서를 개편했습니다. 자료가 빠지면 제출 전에 해당 입력란에 표시합니다.', 'https://beerfriend.co/apply.html'],
 ];
 

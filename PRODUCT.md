@@ -10,4 +10,4 @@ MOAI (internal AI work automation), VFriend (AI companion service), EUM (collabo
 
 ## Deliverables
 
-Korean site (home, six project pages, CV page), `portfolio.pdf` (also at `portfolio/Garam_Kim_Portfolio.pdf`) and `Garam_Kim_CV.pdf` (also at `CV.pdf`). The English pages and PDFs are the previous edition and have not been rebuilt.
+Korean site (home, six project pages, CV page), `portfolio.pdf` (also at `portfolio/Garam_Kim_Portfolio.pdf`) and `Garam_Kim_CV.pdf` (also at `CV.pdf`). The English portfolio retains its ten-page format. Its About and Contact pages cover the current BeeRFriend role, Zeta Voice Call and the Soongsil timetable setup flow. The Korean portfolio includes both projects on page 39.

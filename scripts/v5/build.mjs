@@ -70,6 +70,7 @@ const home = `<section class="hero"><div class="wrap">
 <ul class="hero-links">
 <li><a href="${P}">Portfolio PDF</a></li>
 <li><a href="cv/">CV</a></li>
+<li><a href="en/" lang="en" hreflang="en">English</a></li>
 <li><a href="mailto:${C.person.email}">${C.person.email}</a></li>
 <li><a href="${C.person.links[0][1]}">${C.person.links[0][2]}</a></li>
 </ul>
