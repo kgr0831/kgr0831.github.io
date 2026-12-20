@@ -13,6 +13,7 @@ const rich = segs => segs.map(s => (s.a ? `<em>${esc(s.t)}</em>` : esc(s.t))).jo
 const plain = segs => segs.map(s => s.t).join('').replace(/\n/g, ' ');
 const write = (rel, html) => { const p = join(ROOT, rel); mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, html); };
 const P = C.docs.portfolio;
+const site = l => (l ? ` · <a href="${l[0]}">${esc(l[1])}</a>` : '');
 
 function shell({ rel, title, desc, body, cls = '' }) {
   const up = '../'.repeat(rel.split('/').length - 1);
@@ -89,7 +90,7 @@ ${C.projects.map(card).join('\n')}
 <section id="career" class="career" aria-labelledby="career-h"><div class="wrap">
 <div class="career-col">
 <h2 id="career-h">Experience &amp; Education</h2>
-<table class="rows"><tbody>${C.career.map(([w, o, n]) => `<tr><td class="w">${esc(w)}</td><th scope="row">${esc(o)}</th><td>${esc(n)}</td></tr>`).join('')}</tbody></table>
+<table class="rows"><tbody>${C.career.map(([w, o, n, l]) => `<tr><td class="w">${esc(w)}</td><th scope="row">${esc(o)}</th><td>${esc(n)}${site(l)}</td></tr>`).join('')}</tbody></table>
 </div>
 <div class="career-col">
 <h2>Awards</h2>
@@ -153,7 +154,7 @@ const cvBody = `<article class="cv">
 <ul class="cv-contact"><li><a href="mailto:${C.person.email}">${C.person.email}</a></li><li><a href="https://kgr0831.github.io/">kgr0831.github.io</a></li>${C.person.links.map(([, u, shown]) => `<li><a href="${u}">${esc(shown)}</a></li>`).join('')}<li><a href="https://kgr0831.github.io/${P}">포트폴리오 kgr0831.github.io/${P}</a></li></ul>
 </header>
 <p class="cv-summary"><strong>${esc(C.person.tagline)}.</strong> ${esc(C.cv.summary)}</p>
-<section><h2>Experience</h2>${C.cv.work.map(w => cvRow(w.when, `<strong>${esc(w.org)}</strong> · ${esc(w.role)}`, w.head, w.items)).join('')}</section>
+<section><h2>Experience</h2>${C.cv.work.map(w => cvRow(w.when, `<strong>${esc(w.org)}</strong> · ${esc(w.role)}${site(w.link)}`, w.head, w.items)).join('')}</section>
 <section><h2>Projects</h2>${C.cv.projects.map(w => cvRow(w.when, `<strong>${esc(w.name)}</strong> · ${esc(w.role)}`, '', [], w.desc)).join('')}</section>
 <section><h2>Education</h2>${C.career.filter(r => /학교|정글/.test(r[1])).map(([w, o, n]) => `<p class="cv-line"><span class="cv-when">${esc(w)}</span><span><strong>${esc(o)}</strong> · ${esc(n)}</span></p>`).join('')}</section>
 <div class="cv-cols">

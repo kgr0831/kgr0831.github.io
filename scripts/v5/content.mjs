@@ -59,7 +59,7 @@ export const projects = [
 ];
 
 export const career = [
-  ['2026.10 – 현재', 'BeeRFriend · CPO', '3인 창업 · 제품, 개발, 사업 구상'],
+  ['2026.10 – 현재', 'BeeRFriend · CPO', '3인 창업 · 제품, 개발, 사업 구상', ['https://beerfriend.co/', 'beerfriend.co']],
   ['2026.09 – 현재', 'MOAI · AX Engineer Intern', '사내 AI 업무 도구 개발'],
   ['2026.04 – 08', '숭실평화통일 연구원 · SmartAI Lab', '학부연구생'],
   ['2026.03 – 현재', '숭실대학교 AI소프트웨어학부', '1학년 재학'],
@@ -101,7 +101,7 @@ export const contributions = [
 export const cv = {
   summary: '해결할 문제와 기준을 먼저 정의하고 현업에서 막히는 일을 인터뷰로 확인합니다. AI 에이전트로 MVP를 빠르게 만들고 써 본 사람의 반응으로 고쳐 실제 업무와 서비스에 적용합니다.',
   work: [
-    { when: '2026.10 – 현재', org: 'BeeRFriend', role: 'CPO · 3인 창업팀의 제품, 개발, 사업 구상', head: 'VFriend · 캐릭터와 채팅하고 통화하는 AI 컴패니언 서비스. 웹과 음성 MVP 배포, 원작사 IP를 들여오는 B2B2C 구상(제휴 전 가설)',
+    { when: '2026.10 – 현재', org: 'BeeRFriend', link: ['https://beerfriend.co/', 'beerfriend.co'], role: 'CPO · 3인 창업팀의 제품, 개발, 사업 구상', head: 'VFriend · 캐릭터와 채팅하고 통화하는 AI 컴패니언 서비스. 웹과 음성 MVP 배포, 원작사 IP를 들여오는 B2B2C 구상(제휴 전 가설)',
       items: [
         '기준 시트로 캐릭터 외형을 맞추고 품질 등급별로 생성 경로를 나눔. 고급 등급은 다섯 항목을 검사해 반려되면 한 번 다시 그림',
         '통화의 차례를 인식된 말로 판단하고 구간별 지연을 재서 고침. 일대일 통화의 새 엔진에서 추임새 시작을 0.92초에서 0.32초로 당김',
