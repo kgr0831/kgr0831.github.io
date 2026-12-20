@@ -96,7 +96,7 @@ figcaption { font-size: 14px; color: var(--ink-3); margin-top: 10px; }
 .crumb { font-size: 15px; color: var(--on-deep-2); }
 .crumb a { color: var(--on-deep-2); }
 .phero h1 { font-size: clamp(48px, 7vw, 92px); line-height: 1.02; margin-top: 14px; letter-spacing: -0.03em; }
-.phero-sub { font-size: clamp(20px, 2.2vw, 28px); font-weight: 500; margin-top: 16px; line-height: 1.4; }
+.phero-sub { text-wrap: balance; font-size: clamp(20px, 2.2vw, 28px); font-weight: 500; margin-top: 16px; line-height: 1.4; }
 .phero-lead { color: var(--on-deep-2); margin-top: 18px; }
 .meta { margin-top: 28px; border-top: 1px solid rgba(255, 255, 255, 0.5); font-size: 16px; }
 .meta div { display: grid; grid-template-columns: 5.5em 1fr; gap: 16px; padding: 10px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.24); }

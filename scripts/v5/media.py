@@ -16,7 +16,7 @@ import sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 # site file name: (source file name, max width)
-IMAGES = {"vf-discover.jpg": ("vf-discover-c.png", 1440), "eum-board.jpg": ("eum-draw.jpg", 1497), "oym-hud.jpg": ("oym-hud.jpg", 1600),
+IMAGES = {"vf-home.jpg": ("home.png", 1440), "eum-board.jpg": ("eum-draw.jpg", 1497), "oym-hud.jpg": ("oym-hud.jpg", 1600),
           "rol-laser.jpg": ("rol-laser.jpg", 1600), "dudri-coffee.jpg": ("dudri-coffee.png", 1600)}
 
 

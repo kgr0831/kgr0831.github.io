@@ -7,7 +7,7 @@ export const person = {
   field: 'AX · AI Native',
   tagline: '문제를 발견하고 필요한 기술로 해결합니다',
   intro: '게임을 만들며 시작했습니다. 지금은 AI가 쓰이는 제품을 만듭니다.',
-  now: 'MOAI에서 AX Engineer Intern으로 사내 AI 업무 도구를 만들고 BeeRFriend의 CPO로 AI 컴패니언 서비스 VFriend를 만듭니다.',
+  now: 'MOAI에서 AX Engineer Intern으로 사내 AI 업무 도구를 만들고 BeeRFriend의 CPO로 캐릭터·스토리 챗 서비스 VFriend를 만듭니다.',
   email: 'garam@moai.co',
   links: [
     ['GitHub', 'https://github.com/kgr0831', 'github.com/kgr0831'],
@@ -36,10 +36,10 @@ export const projects = [
     problem: '영업 담당자가 메일 한 통을 쓰기 전에 흩어진 자료를 다시 찾음',
     result: 'AI가 후보와 근거, 초안을 준비하고 담당자가 승인하는 메일 도구. 영업팀이 실제 발송에 사용. 사내 도구 넷을 더 만듦',
     image: { src: 'moai-envelope.jpg', alt: '편지 봉투 그림', caption: '회사 내부 화면과 실제 수치는 싣지 않았습니다' } },
-  { slug: 'vfriend', name: 'VFriend', sub: 'AI 컴패니언 서비스', opener: '10', when: '2026.10 – 현재 · BeeRFriend CPO',
-    problem: '엔딩 뒤에도 캐릭터를 만나고 싶은 팬, 후속 콘텐츠를 만들 여력이 없는 원작사(사업 가설)',
-    result: '한 캐릭터와 채팅하다 통화로 이어지는 서비스. 팀의 오리지널 캐릭터로 이미지 생성, 통화, 기억 선별 시스템을 개발해 배포',
-    image: { src: 'vf-discover.jpg', alt: 'VFriend 탐색 화면', caption: '실제 서비스의 탐색 화면' } },
+  { slug: 'vfriend', name: 'VFriend', sub: '캐릭터·스토리 챗 서비스', opener: '10', when: '2026.10 – 현재 · BeeRFriend CPO',
+    problem: '좋아하는 인물과 더 이야기하고 싶은 팬, 직접 서비스를 만들 여력이 없는 원작사(사업 가설)',
+    result: '랜선 친구 컨셉을 버리고 캐릭터·스토리 챗으로 전환. 오리지널 캐릭터 39명과 이야기 43편을 공개하고 말투와 그림, 통화를 시험해 고침',
+    image: { src: 'vf-home.jpg', alt: 'VFriend 첫 화면', caption: '실제 서비스의 첫 화면' } },
   { slug: 'eum', name: 'EUM', sub: 'AI 네이티브 협업 워크스페이스', opener: '19', when: '2025.12 – 2026.01 · 크래프톤 정글 5인 팀',
     problem: '선이 쌓일수록 느려지는 공동 화이트보드',
     result: '낯선 그래픽스 기술을 AI와 배우며 구조를 재설계. 당시 기록한 평균 23.7 → 58.7 FPS',
@@ -101,11 +101,11 @@ export const contributions = [
 export const cv = {
   summary: '해결할 문제와 기준을 먼저 정의하고 현업에서 막히는 일을 인터뷰로 확인합니다. AI 에이전트로 MVP를 빠르게 만들고 써 본 사람의 반응으로 고쳐 실제 업무와 서비스에 적용합니다.',
   work: [
-    { when: '2026.10 – 현재', org: 'BeeRFriend', link: ['https://beerfriend.co/', 'beerfriend.co'], role: 'CPO · 3인 창업팀의 제품, 개발, 사업 구상', head: 'VFriend · 캐릭터와 채팅하고 통화하는 AI 컴패니언 서비스. 웹과 음성 MVP 배포, 원작사 IP를 들여오는 B2B2C 구상(제휴 전 가설)',
+    { when: '2026.10 – 현재', org: 'BeeRFriend', link: ['https://beerfriend.co/', 'beerfriend.co'], role: 'CPO · 3인 창업팀의 제품, 개발, 사업 구상', head: 'VFriend · AI 랜선 친구에서 방향을 바꿔 새로 만든 캐릭터·스토리 챗. 원작사 IP를 들여오는 구상(제휴 전 가설)',
       items: [
-        '기준 시트로 캐릭터 외형을 맞추고 품질 등급별로 생성 경로를 나눔. 고급 등급은 다섯 항목을 검사해 반려되면 한 번 다시 그림',
-        '통화의 차례를 인식된 말로 판단하고 구간별 지연을 재서 고침. 일대일 통화의 새 엔진에서 추임새 시작을 0.92초에서 0.32초로 당김',
-        '사용자가 실제로 한 말에서만 기억을 만들고 관련성, 중요도, 최근성으로 최대 30개를 골라 씀',
+        '이야기 서른 편을 돌려 말투를 고침. 묘사 지침을 대화 뒤로 옮기고 예시를 줄여 답장의 대사 비율을 평균 54%에서 75%로 올림(이야기 세 편)',
+        '인물마다 기준 초상 한 장으로 그림을 맞추고 짧은 웹툰 도입부와 가로 화면의 비주얼 노벨 모드를 만듦',
+        '통화의 추임새 시작을 0.92초에서 0.32초로 당기고 이용자가 실제로 한 말에서만 기억을 만듦',
       ] },
     { when: '2026.09 – 현재', org: 'MOAI', role: 'AX Engineer Intern', head: '직원 인터뷰에서 시작한 사내 AI 업무 자동화',
       items: [

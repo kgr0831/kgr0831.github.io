@@ -6,7 +6,7 @@ The site, the portfolio and the CV help AX / AI Native product teams judge Garam
 
 ## Selected work
 
-MOAI (internal AI work automation), VFriend (AI companion service), EUM (collaborative whiteboard), On Your Mark (Unity AI Game Jam, team award), Remnents of Light (remote agent development loop), 두드리 (KOSSCCHTHON 2026, team grand prize). Facts, caveats and attributions follow the portfolio, which was checked against each project's sources: team awards are team awards, the EUM frame rate is an old recorded average without logged conditions, the VFriend business model is a plan before any partnership, and no internal MOAI screens, numbers, repositories or pull requests are shown.
+MOAI (internal AI work automation), VFriend (character and story chat), EUM (collaborative whiteboard), On Your Mark (Unity AI Game Jam, team award), Remnents of Light (remote agent development loop), 두드리 (KOSSCCHTHON 2026, team grand prize). Facts, caveats and attributions follow the portfolio, which was checked against each project's sources: team awards are team awards, the EUM frame rate is an old recorded average without logged conditions, the VFriend business model is a plan before any partnership, and no internal MOAI screens, numbers, repositories or pull requests are shown.
 
 ## Deliverables
 
